@@ -23,13 +23,10 @@ annotation class ThemePreviews
 private fun KitButtonPreview() {
     AppTheme(dynamicColor = false) {
         Surface {
-            Row(Modifier.padding(16.dp), horizontalArrangement =
-                Arrangement.spacedBy(8.dp)) {
+            Row(Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 KitButton("Filled", onClick = {})
-                KitButton("Tonal", onClick = {}, style =
-                    KitButtonStyle.Tonal)
-                KitButton("Outlined", onClick = {}, style =
-                    KitButtonStyle.Outlined)
+                KitButton("Tonal", onClick = {}, style = KitButtonStyle.Tonal)
+                KitButton("Outlined", onClick = {}, style = KitButtonStyle.Outlined)
             }
         }
     }
@@ -40,10 +37,8 @@ private fun KitButtonPreview() {
 private fun KitTextFieldPreview() {
     AppTheme(dynamicColor = false) {
         Surface {
-            Column(Modifier.padding(16.dp), verticalArrangement =
-                Arrangement.spacedBy(8.dp)) {
-                KitTextField(value = "Juan", onValueChange = {}, label =
-                    "Your name")
+            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                KitTextField(value = "Juan", onValueChange = {}, label = "Your name")
                 KitTextField(
                     value = "Juan Dela Cruz Jr. the Third",
                     onValueChange = {},
@@ -60,8 +55,7 @@ private fun KitTextFieldPreview() {
 private fun StatusChipPreview() {
     AppTheme(dynamicColor = false) {
         Surface {
-            Row(Modifier.padding(16.dp), horizontalArrangement =
-                Arrangement.spacedBy(8.dp)) {
+            Row(Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 StatusChip(Status.Pending)
                 StatusChip(Status.Active)
                 StatusChip(Status.Done)
@@ -76,8 +70,7 @@ private fun KitCardPreview() {
     AppTheme(dynamicColor = false) {
         Surface {
             Column(
-                Modifier.padding(16.dp), verticalArrangement =
-                    Arrangement.spacedBy(8.dp)
+                Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 KitCard(
                     title = "Collapsed",

@@ -21,8 +21,7 @@ fun StatusChip(status: Status, modifier: Modifier = Modifier) {
         Status.Active -> MaterialTheme.colorScheme.primaryContainer
         Status.Done -> MaterialTheme.colorScheme.tertiaryContainer
     }
-    val container by animateColorAsState(targetValue = target, label =
-        "chipColor")
+    val container by animateColorAsState(targetValue = target, label = "chipColor")
     Surface(
         color = container,
         contentColor = contentColorFor(target),

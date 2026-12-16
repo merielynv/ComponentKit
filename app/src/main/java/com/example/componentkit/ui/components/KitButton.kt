@@ -36,11 +36,8 @@ fun KitButton(
         Text(text)
     }
     when (style) {
-        KitButtonStyle.Filled -> Button(onClick = onClick, modifier =
-            modifier, enabled = enabled, content = content)
-        KitButtonStyle.Tonal -> FilledTonalButton(onClick = onClick, modifier
-        = modifier, enabled = enabled, content = content)
-        KitButtonStyle.Outlined -> OutlinedButton(onClick = onClick, modifier
-        = modifier, enabled = enabled, content = content)
+        KitButtonStyle.Filled -> Button(onClick = onClick, modifier = modifier, enabled = enabled, content = content)
+        KitButtonStyle.Tonal -> FilledTonalButton(onClick = onClick, modifier = modifier, enabled = enabled, content = content)
+        KitButtonStyle.Outlined -> OutlinedButton(onClick = onClick, modifier = modifier, enabled = enabled, content = content)
     }
 }
